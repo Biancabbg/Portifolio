@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfólio – Bianca Battestin Gonçalves
 
 Estrutura:
@@ -9,3 +10,6 @@ Estrutura:
 
 Como atualizar: edite `python/data.py`, depois rode `cd python && python build.py`.
 Abra `index.html` com a extensão Live Server.
+=======
+# Portifolio
+>>>>>>> 56c7c98d91e84793ede2d5f792a1d37835ecc41e
