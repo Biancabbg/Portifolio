@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="Portfólio de {{NOME}}: {{CARGO}}.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav id="nav">
+<a class="logo" href="#topo">{{CURTO}}.</a>
+<a class="l" href="#sobre">Sobre</a><a class="l" href="#skills">Habilidades</a><a class="l" href="#projetos">Projetos</a><a class="l" href="#experiencia">Trajetória</a><a class="l" href="#contato">Contato</a>
+<button class="ic" id="theme" aria-label="Alternar tema claro e escuro">◐</button>
+<button class="ic" id="menu" aria-label="Abrir menu">☰</button>
+</nav></div></header>
+<main class="wrap" id="topo">
+<div class="hero">
+<div>
+<h1>{{NOME}}</h1>
+<p class="role">{{CARGO}}</p>
+<p>{{OBJ}}. Sou de {{CIDADE}} e curto construir sistemas com Java, Python e Flutter.</p>
+<div class="ctas"><a class="btn" href="#projetos">Ver projetos</a><a class="btn ghost" href="#contato">Falar comigo</a></div>
+</div>
+<div class="code" aria-label="Resumo do perfil em código Python"><div class="dots"><i></i><i></i><i></i></div>
+<span class="k">bianca</span> = {<br>
+&nbsp;&nbsp;<span class="s">"curso"</span>: <span class="s">"Engenharia de Software"</span>,<br>
+&nbsp;&nbsp;<span class="s">"faculdade"</span>: <span class="s">"UMC"</span>,<br>
+&nbsp;&nbsp;<span class="s">"linguagens"</span>: [{{PYSKILLS}}],<br>
+&nbsp;&nbsp;<span class="s">"procurando"</span>: <span class="s">"estágio em TI"</span>,<br>
+&nbsp;&nbsp;<span class="s">"aprendendo"</span>: <span class="k">True</span><br>
+}<br><span class="c"># tudo isto está neste portfólio</span></div>
+</div>
+
+<section id="sobre" class="rv"><h2>Sobre mim</h2>
+<div class="about"><div>{{SOBRE}}</div>
+<dl class="facts"><dt>Local</dt><dd>{{CIDADE}}</dd><dt>Formação</dt><dd>Engenharia de Software, UMC (2025–2028)</dd><dt>Objetivo</dt><dd>Estágio em TI e desenvolvimento de sistemas</dd></dl></div></section>
+
+<section id="skills" class="rv"><h2>Habilidades</h2><div class="skills">{{SKILLS}}</div></section>
+
+<section id="projetos" class="rv"><h2>Projetos</h2><div class="projs">{{PROJETOS}}</div></section>
+
+<section id="experiencia" class="rv"><h2>Experiência e formação</h2>{{EXP}}</section>
+
+<section id="comp" class="rv"><h2>Competências</h2><ul class="comp">{{COMP}}</ul></section>
+
+<section id="contato" class="rv"><div class="contact"><h2>Vamos conversar?</h2>
+<p>Estou aberta a oportunidades de estágio em TI. Me chame por e-mail ou LinkedIn.</p>
+<div class="links"><a class="btn" href="mailto:{{EMAIL}}">{{EMAIL}}</a><a class="btn ghost" href="{{LINKEDIN}}" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="{{GITHUB}}" target="_blank" rel="noopener">GitHub</a></div>
+<p style="margin-top:20px;margin-bottom:0">Celular: {{TEL}}</p></div></section>
+</main>
+<footer>© <span id="ano"></span> {{NOME}}. Gerado com Python, HTML, CSS e JavaScript.</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
